@@ -6,6 +6,10 @@ Licence: each series' metadata says `License_Type`: "CC BY-4.0". The four World 
 
 Database dates: World Development Indicators (2) last updated 2026-12-16; Health Nutrition and Population Statistics (16) last updated 2026-07-01.
 
+Why the two databases are kept apart: Health Nutrition and Population Statistics also has a new infections series (not used here), and 3,057 of its 5,089 values differ from the World Development Indicators copy, so the two come from different UNAIDS releases. The World Development Indicators source note still says "date published: 2025-07", but the figures run to 2025, so they must come from a later release; the World Bank does not name it.
+
+The definition of SH.HIV.TOTL says "ages 0-49" while its name says adults 15+ and children. The numbers are all ages: the World Bank's separate series for adults 15+ (39.4 million) and children (1.4 million) add up to its 40.8 million for 2024.
+
 | File | URL | sha256 |
 |---|---|---|
 | SH.HIV.INCD.TL.json.gz | https://api.worldbank.org/v2/country/all/indicator/SH.HIV.INCD.TL?format=json&per_page=30000&source=2 | f16e7ca067ec5a6bb3242514796d104fa1157e6b1623089ee27aa2079789c65c |

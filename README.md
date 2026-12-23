@@ -25,7 +25,7 @@ AIDS-related deaths fell from 2.1 million in 2004 to 630,000 in 2024. The number
 
 ## Source and licence
 
-UNAIDS estimates, as published by the World Bank under [CC BY 4.0](https://datacatalog.worldbank.org/public-licenses#cc-by), from the [World Bank API](https://api.worldbank.org/v2/country/all/indicator/SH.HIV.TOTL?format=json&source=16): World Development Indicators, and Health Nutrition and Population Statistics. Retrieved 23 December 2026. Credit UNAIDS and the World Bank. We put the series side by side and rounded regional rates to two decimals.
+UNAIDS estimates, as published by the World Bank under [CC BY 4.0](https://datacatalog.worldbank.org/public-licenses#cc-by), from the [World Bank API](https://api.worldbank.org/v2/country/all/indicator/SH.HIV.TOTL?format=json&source=16): World Development Indicators, and Health Nutrition and Population Statistics. Retrieved 23 December 2026. Credit UNAIDS and the World Bank. Regional rates are rounded to two decimals.
 
 ## Upkeep
 
