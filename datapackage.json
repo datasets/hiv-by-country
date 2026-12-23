@@ -1,0 +1,733 @@
+{
+  "name": "hiv-by-country",
+  "title": "HIV and AIDS by Country since 1990",
+  "description": "AIDS-related deaths fell from 2.1 million in 2004 to 630,000 in 2024, while the number of people living with HIV rose to 41 million. People living with HIV, new infections, deaths, adult rates and treatment in about 150 countries each year since 1990.",
+  "keywords": [
+    "HIV by country",
+    "people living with HIV",
+    "AIDS deaths by year",
+    "HIV prevalence by country",
+    "new HIV infections",
+    "HIV rate by country",
+    "HIV treatment coverage",
+    "UNAIDS data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0. The World Bank's metadata marks each of the six series CC BY-4.0. Credit: UNAIDS estimates, published by the World Bank.",
+      "path": "https://datacatalog.worldbank.org/public-licenses#cc-by"
+    }
+  ],
+  "sources": [
+    {
+      "title": "UNAIDS estimates, World Bank API: World Development Indicators, new HIV infections (SH.HIV.INCD.TL); also SH.HIV.INCD.TL.P3, SH.DYN.AIDS.ZS and SH.HIV.ARTC.ZS",
+      "path": "https://api.worldbank.org/v2/country/all/indicator/SH.HIV.INCD.TL?format=json&source=2"
+    },
+    {
+      "title": "UNAIDS estimates, World Bank API: Health Nutrition and Population Statistics, people living with HIV (SH.HIV.TOTL)",
+      "path": "https://api.worldbank.org/v2/country/all/indicator/SH.HIV.TOTL?format=json&source=16"
+    },
+    {
+      "title": "UNAIDS estimates, World Bank API: Health Nutrition and Population Statistics, AIDS-related deaths (SH.DYN.AIDS.DH)",
+      "path": "https://api.worldbank.org/v2/country/all/indicator/SH.DYN.AIDS.DH?format=json&source=16"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "maxLagDays": 400,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "new-infections-and-rates": {
+          "key": [
+            "country_code",
+            "year"
+          ],
+          "dateField": "year"
+        },
+        "new-infections-and-rates-world-regions": {
+          "key": [
+            "region_code",
+            "year"
+          ],
+          "dateField": "year"
+        },
+        "people-living-with-hiv-and-deaths": {
+          "key": [
+            "country_code",
+            "year"
+          ],
+          "dateField": "year"
+        },
+        "people-living-with-hiv-and-deaths-world": {
+          "key": "year",
+          "dateField": "year",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "people-living-with-hiv-and-deaths-world",
+      "path": "data/people-living-with-hiv-and-deaths-world.csv",
+      "title": "People living with HIV and AIDS-related deaths worldwide each year since 1990",
+      "description": "Health Nutrition and Population Statistics, World Bank update of 1 July 2026 at first publication; later dates are in sources.csv. An earlier set of UNAIDS estimates than the new infections files.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the estimate."
+          },
+          {
+            "name": "people_living_with_hiv",
+            "type": "integer",
+            "description": "People living with HIV, adults and children."
+          },
+          {
+            "name": "aids_related_deaths",
+            "type": "integer",
+            "description": "Deaths from AIDS-related causes during the year, adults and children."
+          }
+        ]
+      }
+    },
+    {
+      "name": "people-living-with-hiv-and-deaths",
+      "path": "data/people-living-with-hiv-and-deaths.csv",
+      "title": "People living with HIV and AIDS-related deaths by country each year since 1990",
+      "description": "Health Nutrition and Population Statistics, World Bank update of 1 July 2026 at first publication; later dates are in sources.csv. An earlier set of UNAIDS estimates than the new infections files.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as the World Bank names it."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 code (the World Bank's own codes where they differ)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the estimate."
+          },
+          {
+            "name": "people_living_with_hiv",
+            "type": "integer",
+            "description": "People living with HIV, adults and children. Values of 100, 200 and 500 are ceilings: read them as fewer than 100, 200 or 500."
+          },
+          {
+            "name": "aids_related_deaths",
+            "type": "integer",
+            "description": "Deaths from AIDS-related causes during the year, adults and children. Values of 100, 200 and 500 are ceilings: read them as fewer than 100, 200 or 500."
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-infections-and-rates",
+      "path": "data/new-infections-and-rates.csv",
+      "title": "New HIV infections, adult HIV rate and treatment coverage by country each year since 1990",
+      "description": "World Development Indicators, World Bank update of 16 December 2026 at first publication; later dates are in sources.csv.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as the World Bank names it."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 code (the World Bank's own codes where they differ)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the estimate."
+          },
+          {
+            "name": "new_infections",
+            "type": "integer",
+            "description": "People newly infected with HIV during the year, adults and children. Values of 100, 200 and 500 are ceilings: read them as fewer than 100, 200 or 500."
+          },
+          {
+            "name": "new_infections_per_1000",
+            "type": "number",
+            "description": "New infections per 1,000 people without HIV during the year, all ages."
+          },
+          {
+            "name": "adult_rate_15_49",
+            "type": "number",
+            "description": "Percent of people aged 15 to 49 living with HIV. The lowest value is 0.1, so read 0.1 as 0.1 or less."
+          },
+          {
+            "name": "treatment_coverage",
+            "type": "number",
+            "description": "Percent of all people living with HIV who are receiving antiretroviral treatment. Starts in 2000."
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-infections-and-rates-world-regions",
+      "path": "data/new-infections-and-rates-world-regions.csv",
+      "title": "New HIV infections, adult HIV rate and treatment coverage for the world and World Bank regions",
+      "description": "World Development Indicators, World Bank update of 16 December 2026 at first publication; later dates are in sources.csv. Regional rates are the World Bank's weighted averages of the countries it has figures for, rounded here to two decimals.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, or one of the World Bank's regions."
+          },
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "World Bank code for the region; WLD is the world."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the estimate."
+          },
+          {
+            "name": "new_infections",
+            "type": "integer",
+            "description": "People newly infected with HIV during the year, adults and children. World only; the World Bank gives no regional counts."
+          },
+          {
+            "name": "new_infections_per_1000",
+            "type": "number",
+            "description": "New infections per 1,000 people without HIV during the year, all ages."
+          },
+          {
+            "name": "adult_rate_15_49",
+            "type": "number",
+            "description": "Percent of people aged 15 to 49 living with HIV."
+          },
+          {
+            "name": "treatment_coverage",
+            "type": "number",
+            "description": "Percent of all people living with HIV who are receiving antiretroviral treatment. Starts in 2000."
+          }
+        ]
+      }
+    },
+    {
+      "name": "sources",
+      "path": "data/sources.csv",
+      "title": "Where each column comes from and when the World Bank last updated it",
+      "description": "One row per measure.",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "series_code"
+        ],
+        "fields": [
+          {
+            "name": "file",
+            "type": "string",
+            "description": "Start of the data file's name."
+          },
+          {
+            "name": "column",
+            "type": "string",
+            "description": "Column in that file."
+          },
+          {
+            "name": "series_code",
+            "type": "string",
+            "description": "World Bank series code."
+          },
+          {
+            "name": "series_name",
+            "type": "string",
+            "description": "World Bank series name."
+          },
+          {
+            "name": "world_bank_database",
+            "type": "integer",
+            "description": "World Bank database number: 2 is World Development Indicators, 16 is Health Nutrition and Population Statistics."
+          },
+          {
+            "name": "last_updated",
+            "type": "date",
+            "description": "Date the World Bank last updated that database."
+          },
+          {
+            "name": "first_year",
+            "type": "year",
+            "description": "First year with a figure."
+          },
+          {
+            "name": "last_year",
+            "type": "year",
+            "description": "Latest year with a figure."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "aids-related-deaths",
+      "title": "AIDS-related deaths fell from 2.1 million in 2004 to 630,000 in 2024",
+      "description": "People who died of AIDS-related causes each year, worldwide. UNAIDS estimates, from the World Bank's July 2026 update.",
+      "resources": [
+        "people-living-with-hiv-and-deaths-world"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.aids_related_deaths)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.4,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "AIDS-related deaths a year",
+                  "labelExpr": "datum.value == 0 ? '0' : datum.value >= 1e6 ? format(datum.value/1e6, '.1f') + ' million' : format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "AIDS-related deaths",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == 2004"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -10,
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "AIDS-related deaths a year",
+                  "labelExpr": "datum.value == 0 ? '0' : datum.value >= 1e6 ? format(datum.value/1e6, '.1f') + ' million' : format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "text": {
+                "value": "2004: 2.1 million"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              },
+              {
+                "calculate": "datum.yr + ': ' + format(datum.v, ',')",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": 22,
+              "align": "right",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "AIDS-related deaths a year",
+                  "labelExpr": "datum.value == 0 ? '0' : datum.value >= 1e6 ? format(datum.value/1e6, '.1f') + ' million' : format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "new-infections-rising",
+      "title": "New HIV infections in Pakistan have tripled since 2010, and in the Philippines they are up sevenfold",
+      "description": "People newly infected with HIV each year in three countries where the number is rising. The world total fell from 2.1 million to 1.2 million between 2010 and 2025. UNAIDS estimates, from the World Bank's December 2026 update.",
+      "resources": [
+        "new-infections-and-rates"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "padding": {
+          "left": 5,
+          "top": 5,
+          "bottom": 5,
+          "right": 90
+        },
+        "transform": [
+          {
+            "filter": "indexof(['Pakistan','Philippines','Madagascar'], datum.country) >= 0"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.new_infections)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.4
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "New HIV infections a year",
+                  "labelExpr": "format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Pakistan",
+                    "Philippines",
+                    "Madagascar"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "New HIV infections",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "dy": -6,
+              "fontSize": 12,
+              "fontWeight": 600,
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "New HIV infections a year",
+                  "labelExpr": "format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Pakistan",
+                    "Philippines",
+                    "Madagascar"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "text": {
+                "field": "country",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "dy": 8,
+              "fontSize": 12,
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "New HIV infections a year",
+                  "labelExpr": "format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "country",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Pakistan",
+                    "Philippines",
+                    "Madagascar"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                },
+                "legend": null
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+file,column,series_code,series_name,world_bank_database,last_updated,first_year,last_year
+new-infections-and-rates,new_infections,SH.HIV.INCD.TL,Adults (ages 15+) and children (ages 0-14) newly infected with HIV,2,2026-12-16,1990,2025
+new-infections-and-rates,new_infections_per_1000,SH.HIV.INCD.TL.P3,"Incidence of HIV, all (per 1,000 uninfected population)",2,2026-12-16,1990,2025
+new-infections-and-rates,adult_rate_15_49,SH.DYN.AIDS.ZS,"Prevalence of HIV, total (% of population ages 15-49)",2,2026-12-16,1990,2025
+new-infections-and-rates,treatment_coverage,SH.HIV.ARTC.ZS,Antiretroviral therapy coverage (% of people living with HIV),2,2026-12-16,2000,2025
+people-living-with-hiv-and-deaths,people_living_with_hiv,SH.HIV.TOTL,Adults (ages 15+) and children (0-14 years) living with HIV,16,2026-07-01,1990,2024
+people-living-with-hiv-and-deaths,aids_related_deaths,SH.DYN.AIDS.DH,AIDS estimated deaths (UNAIDS estimates),16,2026-07-01,1990,2024
