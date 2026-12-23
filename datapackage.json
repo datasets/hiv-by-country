@@ -15,7 +15,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0. The World Bank's metadata marks each of the six series CC BY-4.0. Credit: UNAIDS estimates, published by the World Bank.",
+      "title": "Creative Commons Attribution 4.0. The World Bank's metadata marks each of the six series CC BY-4.0. Credit: The World Bank: World Development Indicators, and Health Nutrition and Population Statistics: UNAIDS estimates. Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
       "path": "https://datacatalog.worldbank.org/public-licenses#cc-by"
     }
   ],
@@ -94,9 +94,29 @@
             "description": "People living with HIV, adults and children."
           },
           {
+            "name": "people_living_with_hiv_low",
+            "type": "integer",
+            "description": "Low end of UNAIDS's plausible range for people living with HIV. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "people_living_with_hiv_high",
+            "type": "integer",
+            "description": "High end of UNAIDS's plausible range for people living with HIV. Blank where the World Bank gives no bound."
+          },
+          {
             "name": "aids_related_deaths",
             "type": "integer",
             "description": "Deaths from AIDS-related causes during the year, adults and children."
+          },
+          {
+            "name": "aids_related_deaths_low",
+            "type": "integer",
+            "description": "Low end of UNAIDS's plausible range for AIDS-related deaths. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "aids_related_deaths_high",
+            "type": "integer",
+            "description": "High end of UNAIDS's plausible range for AIDS-related deaths. Blank where the World Bank gives no bound."
           }
         ]
       }
@@ -132,12 +152,42 @@
           {
             "name": "people_living_with_hiv",
             "type": "integer",
-            "description": "People living with HIV, adults and children. Values of 100, 200 and 500 are ceilings: read them as fewer than 100, 200 or 500."
+            "description": "People living with HIV, adults and children. Some small values mean \"fewer than\"; the fewer_than column says which."
+          },
+          {
+            "name": "people_living_with_hiv_low",
+            "type": "integer",
+            "description": "Low end of UNAIDS's plausible range for people living with HIV. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "people_living_with_hiv_high",
+            "type": "integer",
+            "description": "High end of UNAIDS's plausible range for people living with HIV. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "people_living_with_hiv_fewer_than",
+            "type": "string",
+            "description": "Which of the numbers for people living with HIV the source marks \"<\": any of value, low and high, separated by spaces. \"value low high\" means all three are less than the numbers shown. Blank where none is marked."
           },
           {
             "name": "aids_related_deaths",
             "type": "integer",
-            "description": "Deaths from AIDS-related causes during the year, adults and children. Values of 100, 200 and 500 are ceilings: read them as fewer than 100, 200 or 500."
+            "description": "Deaths from AIDS-related causes during the year, adults and children. Some small values mean \"fewer than\"; the fewer_than column says which."
+          },
+          {
+            "name": "aids_related_deaths_low",
+            "type": "integer",
+            "description": "Low end of UNAIDS's plausible range for AIDS-related deaths. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "aids_related_deaths_high",
+            "type": "integer",
+            "description": "High end of UNAIDS's plausible range for AIDS-related deaths. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "aids_related_deaths_fewer_than",
+            "type": "string",
+            "description": "Which of the numbers for AIDS-related deaths the source marks \"<\": any of value, low and high, separated by spaces. \"value low high\" means all three are less than the numbers shown. Blank where none is marked."
           }
         ]
       }
@@ -173,22 +223,82 @@
           {
             "name": "new_infections",
             "type": "integer",
-            "description": "People newly infected with HIV during the year, adults and children. Values of 100, 200 and 500 are ceilings: read them as fewer than 100, 200 or 500."
+            "description": "People newly infected with HIV during the year, adults and children. Some small values mean \"fewer than\"; the fewer_than column says which."
+          },
+          {
+            "name": "new_infections_low",
+            "type": "integer",
+            "description": "Low end of UNAIDS's plausible range for new infections. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "new_infections_high",
+            "type": "integer",
+            "description": "High end of UNAIDS's plausible range for new infections. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "new_infections_fewer_than",
+            "type": "string",
+            "description": "Which of the numbers for new infections the source marks \"<\": any of value, low and high, separated by spaces. \"value low high\" means all three are less than the numbers shown. Blank where none is marked."
           },
           {
             "name": "new_infections_per_1000",
             "type": "number",
-            "description": "New infections per 1,000 people without HIV during the year, all ages."
+            "description": "New infections per 1,000 people without HIV during the year, all ages. Mind the \"<\" marks: most country values of 0.1 mean less than 0.1, and all values of 0.01 mean less than 0.01. The fewer_than column says which."
+          },
+          {
+            "name": "new_infections_per_1000_low",
+            "type": "number",
+            "description": "Low end of UNAIDS's plausible range for new infections per 1,000. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "new_infections_per_1000_high",
+            "type": "number",
+            "description": "High end of UNAIDS's plausible range for new infections per 1,000. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "new_infections_per_1000_fewer_than",
+            "type": "string",
+            "description": "Which of the numbers for new infections per 1,000 the source marks \"<\": any of value, low and high, separated by spaces. \"value low high\" means all three are less than the numbers shown. Blank where none is marked."
           },
           {
             "name": "adult_rate_15_49",
             "type": "number",
-            "description": "Percent of people aged 15 to 49 living with HIV. The lowest value is 0.1, so read 0.1 as 0.1 or less."
+            "description": "Percent of people aged 15 to 49 living with HIV. Many country values of 0.1 mean less than 0.1; the fewer_than column says which."
+          },
+          {
+            "name": "adult_rate_15_49_low",
+            "type": "number",
+            "description": "Low end of UNAIDS's plausible range for the adult rate. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "adult_rate_15_49_high",
+            "type": "number",
+            "description": "High end of UNAIDS's plausible range for the adult rate. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "adult_rate_15_49_fewer_than",
+            "type": "string",
+            "description": "Which of the numbers for the adult rate the source marks \"<\": any of value, low and high, separated by spaces. \"value low high\" means all three are less than the numbers shown. Blank where none is marked."
           },
           {
             "name": "treatment_coverage",
             "type": "number",
-            "description": "Percent of all people living with HIV who are receiving antiretroviral treatment. Starts in 2000."
+            "description": "Percent of all people living with HIV who are receiving antiretroviral treatment. Starts in 2000. A few values of 98 mean more than 98; the more_than column says which."
+          },
+          {
+            "name": "treatment_coverage_low",
+            "type": "number",
+            "description": "Low end of UNAIDS's plausible range for treatment coverage. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "treatment_coverage_high",
+            "type": "number",
+            "description": "High end of UNAIDS's plausible range for treatment coverage. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "treatment_coverage_more_than",
+            "type": "string",
+            "description": "Which of the numbers for treatment coverage the source marks \">\": any of value, low and high, separated by spaces. \"high\" means the high bound is more than the number shown. Blank where none is marked."
           }
         ]
       }
@@ -227,9 +337,29 @@
             "description": "People newly infected with HIV during the year, adults and children. World only; the World Bank gives no regional counts."
           },
           {
+            "name": "new_infections_low",
+            "type": "integer",
+            "description": "Low end of UNAIDS's plausible range for new infections. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "new_infections_high",
+            "type": "integer",
+            "description": "High end of UNAIDS's plausible range for new infections. Blank where the World Bank gives no bound."
+          },
+          {
             "name": "new_infections_per_1000",
             "type": "number",
             "description": "New infections per 1,000 people without HIV during the year, all ages."
+          },
+          {
+            "name": "new_infections_per_1000_low",
+            "type": "number",
+            "description": "Low end of UNAIDS's plausible range for new infections per 1,000. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "new_infections_per_1000_high",
+            "type": "number",
+            "description": "High end of UNAIDS's plausible range for new infections per 1,000. Blank where the World Bank gives no bound."
           },
           {
             "name": "adult_rate_15_49",
@@ -237,9 +367,29 @@
             "description": "Percent of people aged 15 to 49 living with HIV."
           },
           {
+            "name": "adult_rate_15_49_low",
+            "type": "number",
+            "description": "Low end of UNAIDS's plausible range for the adult rate. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "adult_rate_15_49_high",
+            "type": "number",
+            "description": "High end of UNAIDS's plausible range for the adult rate. Blank where the World Bank gives no bound."
+          },
+          {
             "name": "treatment_coverage",
             "type": "number",
             "description": "Percent of all people living with HIV who are receiving antiretroviral treatment. Starts in 2000."
+          },
+          {
+            "name": "treatment_coverage_low",
+            "type": "number",
+            "description": "Low end of UNAIDS's plausible range for treatment coverage. Blank where the World Bank gives no bound."
+          },
+          {
+            "name": "treatment_coverage_high",
+            "type": "number",
+            "description": "High end of UNAIDS's plausible range for treatment coverage. Blank where the World Bank gives no bound."
           }
         ]
       }
@@ -304,7 +454,7 @@
     {
       "name": "aids-related-deaths",
       "title": "AIDS-related deaths fell from 2.1 million in 2004 to 630,000 in 2024",
-      "description": "People who died of AIDS-related causes each year, worldwide. UNAIDS estimates, from the World Bank's July 2026 update.",
+      "description": "People who died of AIDS-related causes each year, worldwide. The shaded band is UNAIDS's low to high range. From the World Bank's July 2026 update.",
       "resources": [
         "people-living-with-hiv-and-deaths-world"
       ],
@@ -322,6 +472,14 @@
             "as": "v"
           },
           {
+            "calculate": "toNumber(datum.aids_related_deaths_low)",
+            "as": "lo"
+          },
+          {
+            "calculate": "toNumber(datum.aids_related_deaths_high)",
+            "as": "hi"
+          },
+          {
             "joinaggregate": [
               {
                 "op": "max",
@@ -332,6 +490,45 @@
           }
         ],
         "layer": [
+          {
+            "mark": {
+              "type": "area",
+              "color": "#8b929d",
+              "opacity": 0.22
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7,
+                  "grid": false
+                },
+                "scale": {
+                  "domainMin": 1990,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "lo",
+                "type": "quantitative",
+                "axis": {
+                  "title": "AIDS-related deaths a year",
+                  "labelExpr": "datum.value == 0 ? '0' : datum.value >= 1e6 ? format(datum.value/1e6, '.1f') + ' million' : format(datum.value, ',')",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "domainMin": 0,
+                  "nice": true
+                }
+              },
+              "y2": {
+                "field": "hi"
+              }
+            }
+          },
           {
             "mark": {
               "type": "line",
@@ -377,6 +574,18 @@
                   "field": "v",
                   "type": "quantitative",
                   "title": "AIDS-related deaths",
+                  "format": ","
+                },
+                {
+                  "field": "lo",
+                  "type": "quantitative",
+                  "title": "Low estimate",
+                  "format": ","
+                },
+                {
+                  "field": "hi",
+                  "type": "quantitative",
+                  "title": "High estimate",
                   "format": ","
                 }
               ]
@@ -440,7 +649,7 @@
             ],
             "mark": {
               "type": "text",
-              "dy": 22,
+              "dy": 36,
               "align": "right",
               "fontSize": 13,
               "fontWeight": 600,
@@ -486,7 +695,7 @@
     {
       "name": "new-infections-rising",
       "title": "New HIV infections in Pakistan have tripled since 2010, and in the Philippines they are up sevenfold",
-      "description": "People newly infected with HIV each year in three countries where the number is rising. The world total fell from 2.1 million to 1.2 million between 2010 and 2025. UNAIDS estimates, from the World Bank's December 2026 update.",
+      "description": "People newly infected with HIV each year in the three countries with the largest increases since 2010, among those with figures (Brazil is next). The world total fell from 2.1 million to 1.2 million between 2010 and 2025. UNAIDS estimates, from the World Bank's December 2026 update.",
       "resources": [
         "new-infections-and-rates"
       ],

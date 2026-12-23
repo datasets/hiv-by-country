@@ -1,146 +1,146 @@
-region,region_code,year,new_infections,new_infections_per_1000,adult_rate_15_49,treatment_coverage
-Latin America & Caribbean,LCN,1990,,0.25,0.17,
-Latin America & Caribbean,LCN,1991,,0.27,0.22,
-Latin America & Caribbean,LCN,1992,,0.27,0.25,
-Latin America & Caribbean,LCN,1993,,0.28,0.27,
-Latin America & Caribbean,LCN,1994,,0.28,0.28,
-Latin America & Caribbean,LCN,1995,,0.28,0.3,
-Latin America & Caribbean,LCN,1996,,0.27,0.31,
-Latin America & Caribbean,LCN,1997,,0.26,0.32,
-Latin America & Caribbean,LCN,1998,,0.26,0.33,
-Latin America & Caribbean,LCN,1999,,0.25,0.37,
-Latin America & Caribbean,LCN,2000,,0.25,0.37,10.32
-Latin America & Caribbean,LCN,2001,,0.25,0.4,12.39
-Latin America & Caribbean,LCN,2002,,0.25,0.41,14.05
-Latin America & Caribbean,LCN,2003,,0.25,0.41,16.37
-Latin America & Caribbean,LCN,2004,,0.25,0.41,18.07
-Latin America & Caribbean,LCN,2005,,0.24,0.42,20.39
-Latin America & Caribbean,LCN,2006,,0.24,0.42,22.46
-Latin America & Caribbean,LCN,2007,,0.24,0.46,24.08
-Latin America & Caribbean,LCN,2008,,0.24,0.46,26
-Latin America & Caribbean,LCN,2009,,0.24,0.46,28.35
-Latin America & Caribbean,LCN,2010,,0.23,0.46,31.47
-Latin America & Caribbean,LCN,2011,,0.23,0.47,34.83
-Latin America & Caribbean,LCN,2012,,0.23,0.48,38.24
-Latin America & Caribbean,LCN,2013,,0.23,0.51,41.09
-Latin America & Caribbean,LCN,2014,,0.23,0.51,44.54
-Latin America & Caribbean,LCN,2015,,0.24,0.51,49.51
-Latin America & Caribbean,LCN,2016,,0.24,0.51,52.13
-Latin America & Caribbean,LCN,2017,,0.24,0.55,54.81
-Latin America & Caribbean,LCN,2018,,0.24,0.55,57.8
-Latin America & Caribbean,LCN,2019,,0.24,0.55,61.69
-Latin America & Caribbean,LCN,2020,,0.24,0.55,64.07
-Latin America & Caribbean,LCN,2021,,0.24,0.61,65.5
-Latin America & Caribbean,LCN,2022,,0.24,0.61,66.85
-Latin America & Caribbean,LCN,2023,,0.24,0.61,68.33
-Latin America & Caribbean,LCN,2024,,0.24,0.61,69.76
-Latin America & Caribbean,LCN,2025,,0.24,0.64,70.95
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1990,,0.04,0.1,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1991,,0.05,0.1,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1992,,0.05,0.1,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1993,,0.05,0.1,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1994,,0.05,0.1,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1995,,0.06,0.11,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1996,,0.06,0.11,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1997,,0.06,0.11,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1998,,0.06,0.11,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,1999,,0.06,0.11,
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2000,,0.06,0.11,3.13
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2001,,0.06,0.11,3.52
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2002,,0.06,0.11,4.06
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2003,,0.06,0.11,6.57
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2004,,0.1,0.11,5.97
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2005,,0.1,0.1,6.3
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2006,,0.1,0.1,7.12
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2007,,0.1,0.1,7.22
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2008,,0.1,0.1,8
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2009,,0.09,0.1,8.39
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2010,,0.09,0.1,9.64
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2011,,0.09,0.1,9.75
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2012,,0.09,0.1,10.93
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2013,,0.09,0.1,11.97
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2014,,0.09,0.1,13.81
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,,0.1,0.1,15.53
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,,0.1,0.1,17.75
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,,0.1,0.1,19.08
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,,0.1,0.1,21.9
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,,0.1,0.14,24.3
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,,0.11,0.14,24.24
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,,0.11,0.14,24.87
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,,0.12,0.14,26.45
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,,0.12,0.14,28.94
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,,0.12,0.14,31.09
-"Middle East, North Africa, Afghanistan & Pakistan",MEA,2025,,0.12,0.14,32.47
-South Asia,SAS,2025,,0.09,0.19,76.71
-Sub-Saharan Africa,SSF,1990,,3.63,2.6,
-Sub-Saharan Africa,SSF,1991,,3.95,3.07,
-Sub-Saharan Africa,SSF,1992,,4.11,3.5,
-Sub-Saharan Africa,SSF,1993,,4.14,3.86,
-Sub-Saharan Africa,SSF,1994,,4.12,4.18,
-Sub-Saharan Africa,SSF,1995,,4.01,4.43,
-Sub-Saharan Africa,SSF,1996,,3.92,4.67,
-Sub-Saharan Africa,SSF,1997,,3.8,4.82,
-Sub-Saharan Africa,SSF,1998,,3.65,4.92,
-Sub-Saharan Africa,SSF,1999,,3.47,4.97,
-Sub-Saharan Africa,SSF,2000,,3.31,4.96,0
-Sub-Saharan Africa,SSF,2001,,3.13,4.93,0.08
-Sub-Saharan Africa,SSF,2002,,2.94,4.87,0.38
-Sub-Saharan Africa,SSF,2003,,2.8,4.76,0.64
-Sub-Saharan Africa,SSF,2004,,2.65,4.66,2.05
-Sub-Saharan Africa,SSF,2005,,2.47,4.57,3.81
-Sub-Saharan Africa,SSF,2006,,2.33,4.49,6.34
-Sub-Saharan Africa,SSF,2007,,2.17,4.4,9.99
-Sub-Saharan Africa,SSF,2008,,2.02,4.36,14.14
-Sub-Saharan Africa,SSF,2009,,1.88,4.32,18.35
-Sub-Saharan Africa,SSF,2010,,1.76,4.27,23.46
-Sub-Saharan Africa,SSF,2011,,1.64,4.24,28.33
-Sub-Saharan Africa,SSF,2012,,1.52,4.19,34.04
-Sub-Saharan Africa,SSF,2013,,1.41,4.13,39.22
-Sub-Saharan Africa,SSF,2014,,1.31,4.09,44.61
-Sub-Saharan Africa,SSF,2015,,1.2,4.02,49.69
-Sub-Saharan Africa,SSF,2016,,1.12,3.94,55.37
-Sub-Saharan Africa,SSF,2017,,1,3.83,60.58
-Sub-Saharan Africa,SSF,2018,,0.91,3.74,64.14
-Sub-Saharan Africa,SSF,2019,,0.83,3.64,68.11
-Sub-Saharan Africa,SSF,2020,,0.76,3.54,71.59
-Sub-Saharan Africa,SSF,2021,,0.71,3.42,73.93
-Sub-Saharan Africa,SSF,2022,,0.64,3.3,77.75
-Sub-Saharan Africa,SSF,2023,,0.57,3.16,80.21
-Sub-Saharan Africa,SSF,2024,,0.53,3.04,81.86
-Sub-Saharan Africa,SSF,2025,,0.48,2.9,82.94
-World,WLD,1990,2500000,0.47,0.3,
-World,WLD,1991,2800000,0.54,0.4,
-World,WLD,1992,3100000,0.58,0.4,
-World,WLD,1993,3300000,0.61,0.5,
-World,WLD,1994,3500000,0.64,0.6,
-World,WLD,1995,3500000,0.62,0.6,
-World,WLD,1996,3400000,0.59,0.7,
-World,WLD,1997,3200000,0.56,0.7,
-World,WLD,1998,3100000,0.53,0.7,
-World,WLD,1999,3000000,0.51,0.7,
-World,WLD,2000,2900000,0.48,0.7,2
-World,WLD,2001,2800000,0.46,0.7,2
-World,WLD,2002,2700000,0.44,0.7,3
-World,WLD,2003,2700000,0.43,0.7,3
-World,WLD,2004,2600000,0.41,0.7,4
-World,WLD,2005,2500000,0.39,0.7,6
-World,WLD,2006,2400000,0.37,0.7,9
-World,WLD,2007,2300000,0.36,0.7,12
-World,WLD,2008,2300000,0.34,0.7,16
-World,WLD,2009,2200000,0.33,0.7,19
-World,WLD,2010,2100000,0.31,0.7,24
-World,WLD,2011,2100000,0.3,0.7,28
-World,WLD,2012,2000000,0.29,0.7,33
-World,WLD,2013,1900000,0.27,0.7,37
-World,WLD,2014,1900000,0.26,0.7,42
-World,WLD,2015,1800000,0.25,0.8,47
-World,WLD,2016,1800000,0.24,0.8,52
-World,WLD,2017,1700000,0.22,0.8,57
-World,WLD,2018,1600000,0.21,0.8,60
-World,WLD,2019,1500000,0.2,0.8,65
-World,WLD,2020,1500000,0.19,0.7,68
-World,WLD,2021,1400000,0.18,0.7,70
-World,WLD,2022,1400000,0.18,0.7,73
-World,WLD,2023,1300000,0.17,0.7,75
-World,WLD,2024,1300000,0.16,0.7,77
-World,WLD,2025,1200000,0.15,0.7,78
+region,region_code,year,new_infections,new_infections_low,new_infections_high,new_infections_per_1000,new_infections_per_1000_low,new_infections_per_1000_high,adult_rate_15_49,adult_rate_15_49_low,adult_rate_15_49_high,treatment_coverage,treatment_coverage_low,treatment_coverage_high
+Latin America & Caribbean,LCN,1990,,,,0.25,,,0.17,,,,,
+Latin America & Caribbean,LCN,1991,,,,0.27,,,0.22,,,,,
+Latin America & Caribbean,LCN,1992,,,,0.27,,,0.25,,,,,
+Latin America & Caribbean,LCN,1993,,,,0.28,,,0.27,,,,,
+Latin America & Caribbean,LCN,1994,,,,0.28,,,0.28,,,,,
+Latin America & Caribbean,LCN,1995,,,,0.28,,,0.3,,,,,
+Latin America & Caribbean,LCN,1996,,,,0.27,,,0.31,,,,,
+Latin America & Caribbean,LCN,1997,,,,0.26,,,0.32,,,,,
+Latin America & Caribbean,LCN,1998,,,,0.26,,,0.33,,,,,
+Latin America & Caribbean,LCN,1999,,,,0.25,,,0.37,,,,,
+Latin America & Caribbean,LCN,2000,,,,0.25,,,0.37,,,10.32,,
+Latin America & Caribbean,LCN,2001,,,,0.25,,,0.4,,,12.39,,
+Latin America & Caribbean,LCN,2002,,,,0.25,,,0.41,,,14.05,,
+Latin America & Caribbean,LCN,2003,,,,0.25,,,0.41,,,16.37,,
+Latin America & Caribbean,LCN,2004,,,,0.25,,,0.41,,,18.07,,
+Latin America & Caribbean,LCN,2005,,,,0.24,,,0.42,,,20.39,,
+Latin America & Caribbean,LCN,2006,,,,0.24,,,0.42,,,22.46,,
+Latin America & Caribbean,LCN,2007,,,,0.24,,,0.46,,,24.08,,
+Latin America & Caribbean,LCN,2008,,,,0.24,,,0.46,,,26,,
+Latin America & Caribbean,LCN,2009,,,,0.24,,,0.46,,,28.35,,
+Latin America & Caribbean,LCN,2010,,,,0.23,,,0.46,,,31.47,,
+Latin America & Caribbean,LCN,2011,,,,0.23,,,0.47,,,34.83,,
+Latin America & Caribbean,LCN,2012,,,,0.23,,,0.48,,,38.24,,
+Latin America & Caribbean,LCN,2013,,,,0.23,,,0.51,,,41.09,,
+Latin America & Caribbean,LCN,2014,,,,0.23,,,0.51,,,44.54,,
+Latin America & Caribbean,LCN,2015,,,,0.24,,,0.51,,,49.51,,
+Latin America & Caribbean,LCN,2016,,,,0.24,,,0.51,,,52.13,,
+Latin America & Caribbean,LCN,2017,,,,0.24,,,0.55,,,54.81,,
+Latin America & Caribbean,LCN,2018,,,,0.24,,,0.55,,,57.8,,
+Latin America & Caribbean,LCN,2019,,,,0.24,,,0.55,,,61.69,,
+Latin America & Caribbean,LCN,2020,,,,0.24,,,0.55,,,64.07,,
+Latin America & Caribbean,LCN,2021,,,,0.24,,,0.61,,,65.5,,
+Latin America & Caribbean,LCN,2022,,,,0.24,,,0.61,,,66.85,,
+Latin America & Caribbean,LCN,2023,,,,0.24,,,0.61,,,68.33,,
+Latin America & Caribbean,LCN,2024,,,,0.24,,,0.61,,,69.76,,
+Latin America & Caribbean,LCN,2025,,,,0.24,,,0.64,,,70.95,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1990,,,,0.04,,,0.1,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1991,,,,0.05,,,0.1,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1992,,,,0.05,,,0.1,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1993,,,,0.05,,,0.1,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1994,,,,0.05,,,0.1,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1995,,,,0.06,,,0.11,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1996,,,,0.06,,,0.11,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1997,,,,0.06,,,0.11,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1998,,,,0.06,,,0.11,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,1999,,,,0.06,,,0.11,,,,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2000,,,,0.06,,,0.11,,,3.13,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2001,,,,0.06,,,0.11,,,3.52,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2002,,,,0.06,,,0.11,,,4.06,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2003,,,,0.06,,,0.11,,,6.57,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2004,,,,0.1,,,0.11,,,5.97,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2005,,,,0.1,,,0.1,,,6.3,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2006,,,,0.1,,,0.1,,,7.12,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2007,,,,0.1,,,0.1,,,7.22,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2008,,,,0.1,,,0.1,,,8,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2009,,,,0.09,,,0.1,,,8.39,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2010,,,,0.09,,,0.1,,,9.64,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2011,,,,0.09,,,0.1,,,9.75,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2012,,,,0.09,,,0.1,,,10.93,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2013,,,,0.09,,,0.1,,,11.97,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2014,,,,0.09,,,0.1,,,13.81,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2015,,,,0.1,,,0.1,,,15.53,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2016,,,,0.1,,,0.1,,,17.75,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2017,,,,0.1,,,0.1,,,19.08,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2018,,,,0.1,,,0.1,,,21.9,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2019,,,,0.1,,,0.14,,,24.3,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2020,,,,0.11,,,0.14,,,24.24,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2021,,,,0.11,,,0.14,,,24.87,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2022,,,,0.12,,,0.14,,,26.45,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2023,,,,0.12,,,0.14,,,28.94,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2024,,,,0.12,,,0.14,,,31.09,,
+"Middle East, North Africa, Afghanistan & Pakistan",MEA,2025,,,,0.12,,,0.14,,,32.47,,
+South Asia,SAS,2025,,,,0.09,,,0.19,,,76.71,,
+Sub-Saharan Africa,SSF,1990,,,,3.63,,,2.6,,,,,
+Sub-Saharan Africa,SSF,1991,,,,3.95,,,3.07,,,,,
+Sub-Saharan Africa,SSF,1992,,,,4.11,,,3.5,,,,,
+Sub-Saharan Africa,SSF,1993,,,,4.14,,,3.86,,,,,
+Sub-Saharan Africa,SSF,1994,,,,4.12,,,4.18,,,,,
+Sub-Saharan Africa,SSF,1995,,,,4.01,,,4.43,,,,,
+Sub-Saharan Africa,SSF,1996,,,,3.92,,,4.67,,,,,
+Sub-Saharan Africa,SSF,1997,,,,3.8,,,4.82,,,,,
+Sub-Saharan Africa,SSF,1998,,,,3.65,,,4.92,,,,,
+Sub-Saharan Africa,SSF,1999,,,,3.47,,,4.97,,,,,
+Sub-Saharan Africa,SSF,2000,,,,3.31,,,4.96,,,0,,
+Sub-Saharan Africa,SSF,2001,,,,3.13,,,4.93,,,0.08,,
+Sub-Saharan Africa,SSF,2002,,,,2.94,,,4.87,,,0.38,,
+Sub-Saharan Africa,SSF,2003,,,,2.8,,,4.76,,,0.64,,
+Sub-Saharan Africa,SSF,2004,,,,2.65,,,4.66,,,2.05,,
+Sub-Saharan Africa,SSF,2005,,,,2.47,,,4.57,,,3.81,,
+Sub-Saharan Africa,SSF,2006,,,,2.33,,,4.49,,,6.34,,
+Sub-Saharan Africa,SSF,2007,,,,2.17,,,4.4,,,9.99,,
+Sub-Saharan Africa,SSF,2008,,,,2.02,,,4.36,,,14.14,,
+Sub-Saharan Africa,SSF,2009,,,,1.88,,,4.32,,,18.35,,
+Sub-Saharan Africa,SSF,2010,,,,1.76,,,4.27,,,23.46,,
+Sub-Saharan Africa,SSF,2011,,,,1.64,,,4.24,,,28.33,,
+Sub-Saharan Africa,SSF,2012,,,,1.52,,,4.19,,,34.04,,
+Sub-Saharan Africa,SSF,2013,,,,1.41,,,4.13,,,39.22,,
+Sub-Saharan Africa,SSF,2014,,,,1.31,,,4.09,,,44.61,,
+Sub-Saharan Africa,SSF,2015,,,,1.2,,,4.02,,,49.69,,
+Sub-Saharan Africa,SSF,2016,,,,1.12,,,3.94,,,55.37,,
+Sub-Saharan Africa,SSF,2017,,,,1,,,3.83,,,60.58,,
+Sub-Saharan Africa,SSF,2018,,,,0.91,,,3.74,,,64.14,,
+Sub-Saharan Africa,SSF,2019,,,,0.83,,,3.64,,,68.11,,
+Sub-Saharan Africa,SSF,2020,,,,0.76,,,3.54,,,71.59,,
+Sub-Saharan Africa,SSF,2021,,,,0.71,,,3.42,,,73.93,,
+Sub-Saharan Africa,SSF,2022,,,,0.64,,,3.3,,,77.75,,
+Sub-Saharan Africa,SSF,2023,,,,0.57,,,3.16,,,80.21,,
+Sub-Saharan Africa,SSF,2024,,,,0.53,,,3.04,,,81.86,,
+Sub-Saharan Africa,SSF,2025,,,,0.48,,,2.9,,,82.94,,
+World,WLD,1990,2500000,1900000,3300000,0.47,0.36,0.64,0.3,0.3,0.4,,,
+World,WLD,1991,2800000,2200000,3800000,0.54,0.41,0.72,0.4,0.3,0.4,,,
+World,WLD,1992,3100000,2400000,4200000,0.58,0.44,0.78,0.4,0.4,0.5,,,
+World,WLD,1993,3300000,2500000,4400000,0.61,0.46,0.82,0.5,0.4,0.6,,,
+World,WLD,1994,3500000,2700000,4700000,0.64,0.48,0.86,0.6,0.5,0.6,,,
+World,WLD,1995,3500000,2600000,4600000,0.62,0.47,0.83,0.6,0.5,0.7,,,
+World,WLD,1996,3400000,2600000,4500000,0.59,0.45,0.8,0.7,0.6,0.8,,,
+World,WLD,1997,3200000,2500000,4300000,0.56,0.42,0.75,0.7,0.6,0.8,,,
+World,WLD,1998,3100000,2400000,4200000,0.53,0.4,0.72,0.7,0.6,0.8,,,
+World,WLD,1999,3000000,2300000,4000000,0.51,0.38,0.68,0.7,0.6,0.8,,,
+World,WLD,2000,2900000,2200000,3900000,0.48,0.37,0.65,0.7,0.6,0.8,2,1,2
+World,WLD,2001,2800000,2200000,3800000,0.46,0.35,0.62,0.7,0.6,0.8,2,2,3
+World,WLD,2002,2700000,2100000,3700000,0.44,0.34,0.6,0.7,0.6,0.8,3,2,3
+World,WLD,2003,2700000,2000000,3600000,0.43,0.32,0.57,0.7,0.6,0.8,3,2,4
+World,WLD,2004,2600000,2000000,3500000,0.41,0.31,0.56,0.7,0.6,0.8,4,3,5
+World,WLD,2005,2500000,1900000,3400000,0.39,0.3,0.53,0.7,0.6,0.8,6,5,8
+World,WLD,2006,2400000,1900000,3300000,0.37,0.28,0.5,0.7,0.6,0.8,9,7,11
+World,WLD,2007,2300000,1800000,3200000,0.36,0.27,0.48,0.7,0.6,0.8,12,9,14
+World,WLD,2008,2300000,1700000,3100000,0.34,0.26,0.46,0.7,0.6,0.8,16,12,19
+World,WLD,2009,2200000,1700000,2900000,0.33,0.25,0.44,0.7,0.6,0.8,19,15,23
+World,WLD,2010,2100000,1600000,2900000,0.31,0.24,0.42,0.7,0.6,0.8,24,18,28
+World,WLD,2011,2100000,1600000,2800000,0.3,0.23,0.4,0.7,0.6,0.8,28,21,34
+World,WLD,2012,2000000,1500000,2700000,0.29,0.22,0.38,0.7,0.6,0.8,33,25,40
+World,WLD,2013,1900000,1500000,2600000,0.27,0.21,0.37,0.7,0.6,0.9,37,28,45
+World,WLD,2014,1900000,1400000,2500000,0.26,0.2,0.35,0.7,0.6,0.9,42,32,51
+World,WLD,2015,1800000,1400000,2400000,0.25,0.19,0.33,0.8,0.6,0.9,47,36,57
+World,WLD,2016,1800000,1300000,2400000,0.24,0.18,0.32,0.8,0.6,0.9,52,39,63
+World,WLD,2017,1700000,1300000,2200000,0.22,0.17,0.3,0.8,0.6,0.9,57,43,68
+World,WLD,2018,1600000,1200000,2200000,0.21,0.16,0.29,0.8,0.6,0.9,60,46,73
+World,WLD,2019,1500000,1200000,2100000,0.2,0.15,0.27,0.8,0.6,0.9,65,49,78
+World,WLD,2020,1500000,1100000,2000000,0.19,0.15,0.26,0.7,0.6,0.9,68,51,82
+World,WLD,2021,1400000,1100000,1900000,0.18,0.14,0.25,0.7,0.6,0.9,70,53,84
+World,WLD,2022,1400000,1100000,1800000,0.18,0.13,0.24,0.7,0.6,0.8,73,55,88
+World,WLD,2023,1300000,1000000,1800000,0.17,0.13,0.23,0.7,0.6,0.8,75,57,90
+World,WLD,2024,1300000,980000,1700000,0.16,0.12,0.22,0.7,0.6,0.8,77,58,92
+World,WLD,2025,1200000,950000,1700000,0.15,0.12,0.21,0.7,0.6,0.8,78,59,94
