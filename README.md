@@ -20,7 +20,7 @@ Nearly every country and world figure comes with UNAIDS's low and high bounds.
 ## Caveats
 
 - **China, Russia and the United States have no figures**, nor do Ukraine, Iran, Turkey or Japan. Country rows add up to 35 million people living with HIV in 2024, against a world total of 41 million.
-- **Other gaps:** India has counts for the latest year only. France has no deaths. Côte d'Ivoire, Senegal, Guatemala and 13 others have no new infections. Canada stops at 2022.
+- **Other gaps:** India has counts for the latest year only. France has no deaths. Côte d'Ivoire, Senegal, Guatemala and 13 others have no new-infection figures. Canada stops at 2022.
 - **These are modelled estimates, and some ranges are wide.** Deaths in 2024 could be anywhere from 490,000 to 820,000. DR Congo, Romania and Timor-Leste have no bounds.
 - **Many small numbers mean "fewer than".** The source marks them, as in `<200` or `<0.1`; the `fewer_than` columns say which.
 - **The two pairs of files come from different UNAIDS releases** (World Bank updates of 1 July 2026 for people living with HIV and deaths, 16 December 2026 for the rest). Don't divide one by the other.
