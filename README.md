@@ -1,4 +1,4 @@
-AIDS-related deaths fell from 2.1 million in 2004 to 630,000 in 2024. The number of people living with HIV went the other way, from 30 million to 41 million. These are UNAIDS's yearly estimates for about 150 countries since 1990, as published by the World Bank.
+AIDS-related deaths fell from 2.1 million in 2004 to 630,000 in 2024. (In November 2026 UNAIDS revised 2024 to [600,000 and put 2025 at 570,000](https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf); the World Bank file used here does not have that yet.) The number of people living with HIV went the other way, from 30 million to 41 million. These are UNAIDS's yearly estimates for about 150 countries since 1990, as published by the World Bank.
 
 ## What stands out
 
